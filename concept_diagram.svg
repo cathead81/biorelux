@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" fill="none">
+  <defs>
+    <linearGradient id="cfdGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E53935"/>
+      <stop offset="25%" stop-color="#FB8C00"/>
+      <stop offset="50%" stop-color="#FDD835"/>
+      <stop offset="75%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#1E88E5"/>
+    </linearGradient>
+    <linearGradient id="fusionGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4DD0E1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1E88E5" stop-opacity="0.3"/>
+    </linearGradient>
+    <radialGradient id="neuralPulse" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#4DD0E1" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#1E88E5" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#1E88E5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="f1" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#90CAF9" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { font: 700 42px 'Helvetica Neue', Arial, sans-serif; fill: #1E88E5; text-anchor: middle; }
+      .subtitle { font: 400 24px 'Helvetica Neue', Arial, sans-serif; fill: #546E7A; text-anchor: middle; }
+      .section { font: 700 26px 'Helvetica Neue', Arial, sans-serif; fill: #1E88E5; }
+      .label { font: 400 20px 'Helvetica Neue', Arial, sans-serif; fill: #37474F; }
+      .small { font: 400 18px 'Helvetica Neue', Arial, sans-serif; fill: #37474F; }
+      .chip { fill: #ECEFF1; stroke: #90A4AE; stroke-width: 1; rx: 10; }
+      .box { fill: #F5F8FA; stroke: #CFD8DC; stroke-width: 2; rx: 16; }
+      .arrow { stroke: #1E88E5; stroke-width: 3; marker-end: url(#arrowHead); }
+      .thin-arrow { stroke: #26C6DA; stroke-width: 2; marker-end: url(#arrowHeadThin); }
+    </style>
+    <marker id="arrowHead" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1E88E5" />
+    </marker>
+    <marker id="arrowHeadThin" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 z" fill="#26C6DA" />
+    </marker>
+  </defs>
+
+  <rect x="30" y="30" width="1540" height="1140" rx="24" fill="#FFFFFF" stroke="#B0BEC5" stroke-width="2"/>
+  <text x="800" y="90" class="title">AI-Driven Digital Airway Model for Predicting MAD Response</text>
+  <text x="800" y="130" class="subtitle">Premium scientific illustration • CFD • Microbiome • Neural Fusion</text>
+
+  <rect x="60" y="160" width="1480" height="180" class="box"/>
+  <text x="80" y="190" class="section">Input Layer</text>
+
+  <g transform="translate(90,200)">
+    <rect width="220" height="110" fill="#E3F2FD" stroke="#90CAF9" rx="12"/>
+    <text x="110" y="30" class="label" text-anchor="middle">3D CBCT Airway Scan</text>
+    <path d="M30 60 C60 20, 160 20, 190 60 C160 100, 60 100, 30 60 Z" fill="#4DD0E1" opacity="0.75"/>
+    <path d="M40 60 C70 30, 150 30, 180 60" stroke="#1E88E5" stroke-width="3" fill="none" opacity="0.8"/>
+    <circle cx="70" cy="70" r="6" fill="#1E88E5"/><circle cx="150" cy="70" r="6" fill="#1E88E5"/>
+  </g>
+
+  <g transform="translate(340,200)">
+    <rect width="240" height="110" fill="#E8F5E9" stroke="#A5D6A7" rx="12"/>
+    <text x="120" y="30" class="label" text-anchor="middle">EGD Collapse Pattern</text>
+    <rect x="20" y="45" width="200" height="50" fill="#263238" rx="8"/>
+    <rect x="25" y="50" width="40" height="40" fill="#E53935" rx="6" opacity="0.8"/>
+    <rect x="70" y="50" width="40" height="40" fill="#FB8C00" rx="6" opacity="0.8"/>
+    <rect x="115" y="50" width="40" height="40" fill="#FDD835" rx="6" opacity="0.8"/>
+    <rect x="160" y="50" width="40" height="40" fill="#4DD0E1" rx="6" opacity="0.8"/>
+  </g>
+
+  <g transform="translate(610,200)">
+    <rect width="240" height="110" fill="#FFF8E1" stroke="#FFE082" rx="12"/>
+    <text x="120" y="30" class="label" text-anchor="middle">Microbiome Sampling</text>
+    <g transform="translate(35,50)">
+      <circle cx="25" cy="25" r="22" fill="#4DD0E1" opacity="0.9"/>
+      <text x="25" y="30" class="small" text-anchor="middle" fill="#fff">Prev</text>
+      <circle cx="90" cy="25" r="22" fill="#1E88E5" opacity="0.9"/>
+      <text x="90" y="30" class="small" text-anchor="middle" fill="#fff">Fuso</text>
+      <circle cx="155" cy="25" r="22" fill="#26C6DA" opacity="0.9"/>
+      <text x="155" y="30" class="small" text-anchor="middle" fill="#fff">Veil</text>
+    </g>
+  </g>
+
+  <g transform="translate(880,200)">
+    <rect width="240" height="110" fill="#ECEFF1" stroke="#B0BEC5" rx="12"/>
+    <text x="120" y="30" class="label" text-anchor="middle">Mandibular Advancement</text>
+    <rect x="30" y="60" width="180" height="10" fill="#CFD8DC" rx="5"/>
+    <rect x="30" y="58" width="90" height="14" fill="#1E88E5" rx="7"/>
+    <text x="120" y="95" class="small" text-anchor="middle">0 – 6 mm Slider</text>
+  </g>
+
+  <line x1="1130" y1="255" x2="1400" y2="255" class="arrow"/>
+  <text x="1265" y="245" class="small" text-anchor="middle">Feature Extraction</text>
+
+  <rect x="60" y="370" width="1480" height="210" class="box"/>
+  <text x="80" y="400" class="section">Biomechanics + CFD</text>
+
+  <g transform="translate(90,430)">
+    <path d="M0 60 C150 -20, 320 -20, 470 60 C320 140, 150 140, 0 60 Z" fill="#ECEFF1" stroke="#B0BEC5" stroke-width="3"/>
+    <path d="M30 60 C170 10, 300 10, 440 60" stroke="url(#cfdGradient)" stroke-width="20" fill="none" stroke-linecap="round"/>
+    <path d="M40 70 C170 30, 300 30, 430 70" stroke="#26C6DA" stroke-width="4" fill="none" stroke-dasharray="8 8"/>
+    <path d="M40 80 C170 50, 300 50, 430 80" stroke="#1E88E5" stroke-width="3" fill="none" stroke-dasharray="4 8"/>
+    <circle cx="120" cy="40" r="6" fill="#E53935"/>
+    <circle cx="220" cy="30" r="6" fill="#FB8C00"/>
+    <circle cx="320" cy="45" r="6" fill="#FDD835"/>
+    <circle cx="410" cy="70" r="6" fill="#4DD0E1"/>
+    <text x="30" y="130" class="small">Velocity</text>
+    <text x="140" y="130" class="small">Streamlines</text>
+    <text x="260" y="130" class="small">Pressure Δ</text>
+    <text x="380" y="130" class="small">WSS</text>
+  </g>
+
+  <g transform="translate(600,430)">
+    <rect width="300" height="140" class="chip"/>
+    <text x="150" y="35" class="label" text-anchor="middle">Airway Resistance Index</text>
+    <text x="150" y="65" class="small" text-anchor="middle">Collapse Vulnerability Score</text>
+    <g transform="translate(30,85)">
+      <rect width="80" height="40" fill="#E3F2FD" rx="8" stroke="#90CAF9"/>
+      <text x="40" y="26" class="small" text-anchor="middle">CFD</text>
+      <rect x="100" width="80" height="40" fill="#E8F5E9" rx="8" stroke="#A5D6A7"/>
+      <text x="140" y="26" class="small" text-anchor="middle">Pressure</text>
+      <rect x="200" width="80" height="40" fill="#FFF3E0" rx="8" stroke="#FFB74D"/>
+      <text x="240" y="26" class="small" text-anchor="middle">WSS</text>
+    </g>
+  </g>
+
+  <line x1="930" y1="500" x2="1350" y2="500" class="arrow"/>
+  <text x="1140" y="485" class="small" text-anchor="middle">Outputs: Airway Resistance Index, Collapse Vulnerability</text>
+
+  <rect x="60" y="610" width="1480" height="190" class="box"/>
+  <text x="80" y="640" class="section">Microbiome Layer</text>
+
+  <g transform="translate(90,660)">
+    <circle cx="120" cy="60" r="60" fill="#E3F2FD" stroke="#90CAF9"/>
+    <path d="M120 0 A60 60 0 0 1 175 28 L120 60 Z" fill="#1E88E5"/>
+    <path d="M175 28 A60 60 0 0 1 150 110 L120 60 Z" fill="#4DD0E1"/>
+    <path d="M150 110 A60 60 0 0 1 70 105 L120 60 Z" fill="#26C6DA"/>
+    <path d="M70 105 A60 60 0 0 1 120 0 L120 60 Z" fill="#B0BEC5"/>
+    <text x="120" y="135" class="small" text-anchor="middle">Abundance</text>
+  </g>
+
+  <g transform="translate(340,655)">
+    <rect width="260" height="110" class="chip"/>
+    <text x="130" y="35" class="label" text-anchor="middle">Hypoxia-associated taxa</text>
+    <text x="130" y="70" class="small" text-anchor="middle" fill="#E53935">Prevotella • Fusobacterium</text>
+    <line x1="260" y1="55" x2="370" y2="-70" class="thin-arrow"/>
+    <line x1="260" y1="55" x2="380" y2="40" class="thin-arrow"/>
+    <line x1="260" y1="55" x2="380" y2="140" class="thin-arrow"/>
+  </g>
+
+  <g transform="translate(660,655)">
+    <rect width="260" height="110" class="chip"/>
+    <text x="130" y="35" class="label" text-anchor="middle">Anti-inflammatory cluster</text>
+    <text x="130" y="70" class="small" text-anchor="middle" fill="#1E88E5">Veillonella • Lactobacillus</text>
+    <line x1="0" y1="55" x2="-100" y2="-60" class="thin-arrow"/>
+    <line x1="0" y1="55" x2="-120" y2="30" class="thin-arrow"/>
+    <line x1="0" y1="55" x2="-120" y2="140" class="thin-arrow"/>
+  </g>
+
+  <g transform="translate(1000,640)">
+    <rect width="480" height="140" class="chip"/>
+    <text x="240" y="35" class="label" text-anchor="middle">Linking microbiome ↔ CFD metrics</text>
+    <text x="240" y="65" class="small" text-anchor="middle">Inflammation gradient • Hypoxia risk • Shear stress resilience</text>
+    <text x="240" y="95" class="small" text-anchor="middle">Color-coded clusters and correlations</text>
+  </g>
+
+  <rect x="60" y="830" width="1480" height="310" class="box"/>
+  <text x="80" y="860" class="section">AI Model Layer</text>
+
+  <g transform="translate(90,880)">
+    <rect width="340" height="220" fill="#E3F2FD" stroke="#90CAF9" rx="16"/>
+    <text x="170" y="35" class="label" text-anchor="middle">CNN: CBCT + EGD imagery</text>
+    <g transform="translate(30,70)">
+      <rect width="120" height="90" fill="#1E88E5" opacity="0.8" rx="10"/>
+      <rect x="70" y="20" width="120" height="90" fill="#4DD0E1" opacity="0.7" rx="10"/>
+      <rect x="140" y="40" width="120" height="90" fill="#81D4FA" opacity="0.7" rx="10"/>
+    </g>
+    <line x1="350" y1="130" x2="420" y2="130" class="arrow"/>
+  </g>
+
+  <g transform="translate(470,880)">
+    <rect width="280" height="220" fill="#E8F5E9" stroke="#A5D6A7" rx="16"/>
+    <text x="140" y="35" class="label" text-anchor="middle">Dense Net: microbiome + clinical</text>
+    <g transform="translate(30,70)">
+      <rect width="60" height="50" fill="#C8E6C9" rx="10"/>
+      <rect x="80" width="60" height="50" fill="#A5D6A7" rx="10"/>
+      <rect x="160" width="60" height="50" fill="#4DD0E1" rx="10"/>
+      <rect x="40" y="70" width="60" height="50" fill="#1E88E5" rx="10"/>
+      <rect x="120" y="70" width="60" height="50" fill="#26C6DA" rx="10"/>
+      <rect x="200" y="70" width="60" height="50" fill="#81D4FA" rx="10"/>
+    </g>
+    <line x1="280" y1="130" x2="350" y2="130" class="arrow"/>
+  </g>
+
+  <g transform="translate(810,890)">
+    <circle cx="150" cy="120" r="110" fill="url(#neuralPulse)"/>
+    <circle cx="150" cy="120" r="80" fill="#ffffff" stroke="#4DD0E1" stroke-width="6"/>
+    <text x="150" y="85" class="label" text-anchor="middle">Fusion</text>
+    <text x="150" y="115" class="small" text-anchor="middle">Ensemble Layer</text>
+    <text x="150" y="145" class="small" text-anchor="middle">CNN + Dense NN</text>
+    <line x1="430" y1="120" x2="560" y2="120" class="arrow"/>
+  </g>
+
+  <g transform="translate(1210,880)">
+    <rect width="300" height="220" fill="#FFFFFF" stroke="#1E88E5" stroke-width="3" rx="16" filter="url(#f1)"/>
+    <text x="150" y="35" class="label" text-anchor="middle">Predictive Outputs</text>
+    <g transform="translate(30,70)">
+      <rect width="240" height="40" class="chip"/>
+      <text x="120" y="26" class="small" text-anchor="middle">MAD Responder Probability</text>
+      <rect y="60" width="240" height="40" class="chip"/>
+      <text x="120" y="86" class="small" text-anchor="middle">Optimal Advancement (mm)</text>
+      <rect y="120" width="240" height="40" class="chip"/>
+      <text x="120" y="146" class="small" text-anchor="middle">Digital Airway Twin Simulation</text>
+    </g>
+  </g>
+
+  <line x1="400" y1="350" x2="400" y2="420" class="arrow"/>
+  <line x1="620" y1="350" x2="620" y2="420" class="arrow"/>
+  <line x1="850" y1="350" x2="850" y2="420" class="arrow"/>
+  <line x1="1080" y1="350" x2="1080" y2="420" class="arrow"/>
+
+  <line x1="350" y1="580" x2="350" y2="630" class="arrow"/>
+  <line x1="740" y1="580" x2="740" y2="630" class="arrow"/>
+  <line x1="1220" y1="580" x2="1220" y2="630" class="arrow"/>
+
+  <line x1="1240" y1="770" x2="1240" y2="860" class="arrow"/>
+  <line x1="960" y1="770" x2="960" y2="890" class="arrow"/>
+
+  <line x1="1410" y1="1010" x2="1490" y2="1010" class="thin-arrow"/>
+  <text x="1450" y="990" class="small" text-anchor="middle">Clinical decision</text>
+</svg>
